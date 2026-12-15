@@ -1304,30 +1304,6 @@
     }
    }
   },
-  "ddcolor": {
-   "source": "ONNX export of DDColor tiny (Hugging Face piddnad/ddcolor_paper_tiny) by tools/export_ddcolor.py; ddcolor/export.json has the details and the check against PyTorch",
-   "licence": "Apache-2.0 (ddcolor/LICENSE), (c) the DDColor authors",
-   "files": {
-    "ddcolor_tiny.onnx": {
-     "size": 135696757,
-     "sha": "422bfa6f6d27d57106412d70874b4b8468bb29b777f16e3e15dfc9958f5b72cf",
-     "parts": [
-      {
-       "size": 95000000,
-       "sha": "f5d5a5408245c2a71250ad4f13305d1ebb5f2e412b882c513fd3440af4657307"
-      },
-      {
-       "size": 40696757,
-       "sha": "0f45c428f8bce5afe4fa4a4fce3952e487b52fb8f000818296152eebb0e91e89"
-      }
-     ]
-    },
-    "export.json": {
-     "size": 3159,
-     "sha": "15250b28c02c5179a60caf19c34f5156751090b759d1a746ae967fd1727c4c70"
-    }
-   }
-  },
   "movenet": {
    "source": "ONNX conversion of Google's MoveNet SinglePose Lightning v4 (float16 TFLite) by tools/export_movenet.py; movenet/export.json has the details and the check against TFLite",
    "licence": "Apache-2.0 (movenet/LICENSE), (c) Google LLC",
@@ -1361,6 +1337,30 @@
     "LICENSE-APACHE": {
      "size": 10837,
      "sha": "1eaee808c5fb6b4e895ba30425285a5cdc5dd25bba2cd230f264c2200c331aec"
+    }
+   }
+  },
+  "ddcolor": {
+   "source": "ONNX export of DDColor tiny (Hugging Face piddnad/ddcolor_paper_tiny) by tools/export_ddcolor.py; ddcolor/export.json has the details and the check against PyTorch",
+   "licence": "Apache-2.0 (ddcolor/LICENSE), (c) the DDColor authors",
+   "files": {
+    "ddcolor_tiny.onnx": {
+     "size": 135696757,
+     "sha": "422bfa6f6d27d57106412d70874b4b8468bb29b777f16e3e15dfc9958f5b72cf",
+     "parts": [
+      {
+       "size": 95000000,
+       "sha": "f5d5a5408245c2a71250ad4f13305d1ebb5f2e412b882c513fd3440af4657307"
+      },
+      {
+       "size": 40696757,
+       "sha": "0f45c428f8bce5afe4fa4a4fce3952e487b52fb8f000818296152eebb0e91e89"
+      }
+     ]
+    },
+    "export.json": {
+     "size": 3159,
+     "sha": "15250b28c02c5179a60caf19c34f5156751090b759d1a746ae967fd1727c4c70"
     }
    }
   }
